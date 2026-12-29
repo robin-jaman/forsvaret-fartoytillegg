@@ -1,0 +1,10 @@
+*.dat
+*.csv
+*.xlsx
+*.ipynb
+*.json
+
+venv/
+.venv/
+.csv/
+.env
